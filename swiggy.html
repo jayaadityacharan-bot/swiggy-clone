@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fc8019;
+      color: #333;
+    }
+
+    .container {
+      max-width: 400px;
+      margin: 80px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #fc8019;
+    }
+
+    label {
+      display: block;
+      margin: 12px 0 6px;
+      font-weight: bold;
+    }
+
+    input[type="text"], input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .btn {
+      background: #fc8019;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background: #ff9933;
+    }
+
+    .user-details {
+      margin-top: 40px;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .user-details h3 {
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    .user-details p {
+      margin: 6px 0;
+    }
+ 
+
+    <div class="container">
+    <h2>Login to Swiggy</h2>
+    <form>
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter your name">
+
+      <label for="mobile">Mobile Number</label>
+      <input type="number" id="mobile" placeholder="Enter mobile number">
+
+      <label for="otp">OTP</label>
+      <input type="number" id="otp" placeholder="Enter OTP">
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <div class="user-details">
+      <h3>User Details</h3>
+      <p><strong>Name:</strong> Prasad</p>
+      <p><strong>Mobile:</strong> +91 9876543210</p>
+      <p><strong>Location:</strong> Bheemunipatnam, AP</p>
+    </div>
+  
+    <title>Swiggy Clone</title>
+    <style>
+        body {
+            font-family: Arial, Courier New;
+            margin: 0;
+            background: #fc8019;
+        }
+
+        header {
+            background: #fc8019;
+            color: whitesmoke;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+        }
+
+        header img {
+            height: 40px;
+            margin-right: 40px;
+        }
+
+        nav {
+            margin-left: auto;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-inline: 20px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .restaurant-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            padding: 20px;
+            justify-content: center;
+        }
+
+        .restaurant {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px #eee;
+            width: 260px;
+            padding: 16px;
+        }
+
+        .restaurant img {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        .restaurant h2 {
+            font-size: 1.5em;
+            margin: 10px 0 6px;
+        }
+
+        .restaurant p {
+            margin: 0 0 8px;
+            color: #666;
+        }
+
+        .order-btn {
+            background: #fc8019;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .order-btn:hover {
+            background: #ff9933;
+        }
+
+        .login {
+            background-color: #666;
+            color: white;
+            padding: 24px 20px;
+            border-radius: 10px;
+            margin: 40px auto;
+            max-width: 400px;
+            text-align: left;
+        }
+
+        .login img {
+            width: 100px;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .login h2 {
+            margin-bottom: 10px;
+        }
+
+        .login p {
+            margin: 6px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Swiggy_logo.png" alt="Swiggy Logo">
+        <h1>Swiggy</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Restaurants</a>
+            <a href="#">Cart</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 style="color: white;">Popular Restaurants</h2>
+        <div class="restaurant-list">
+            <!-- Restaurant Cards -->
+            <div class="restaurant">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.jKilVz-KEBlMiR3OxWtQggHaE5" alt="Pizza Place">
+                <h2>Pizza Palace</h2>
+                <p>Italian, Pizza</p>
+                <p>⭐ 4.5 | 30 mins</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+
+            <div class="restaurant">
+                <img src="https://static.wixstatic.com/media/6818fc_ec16e53503dd414c97ec3e3f5a2ef670~mv2.jpg" alt="Burger Joint">
+                <h2>Burger Joint</h2>
+                <p>American, Burgers</p>
+                <p>⭐ 4.2 | 25 mins</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+
+            <div class="restaurant">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.Y-PObWgcH0GSGJOXOKYs-gAAAA" alt="Biryani House">
+                <h2>Biryani House</h2>
+                <p>Indian, Biryani</p>
+                <p>⭐ 4.7 | 35 mins</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+
+            <div class="restaurant">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.eb8nTGs2MGtkod5K6VhZNgHaE8" alt="Noodle Bar">
+                <h2>Noodle Bar</h2>
+                <p>Chinese, Noodles</p>
+                <p>⭐ 4.3 | 28 mins</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+        </div>
+
+        <!-- Login Section -->
+        <div class="login">
+            <img src="https://images.vexels.com/media/users/3/140702/isolated/preview/ce82c666e429b2eaefc75eac07eb40a9-login-grey-button.png" alt="Login Icon">
+            <h2>Login</h2>
+            <p>Username</p>
+            <p>Enter your mobile number</p>
+            <p>Enter OTP</p>
+        </div>
+    </div>
+</body>
+</html>
